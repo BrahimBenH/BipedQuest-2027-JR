@@ -1,4 +1,3 @@
-
 import cv2
 import numpy as np
 
@@ -54,12 +53,12 @@ while True:
 
     # Convert the image to grayscale.
     # ArUco detection primarily uses black and white patterns.
-    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+    gray_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
 
     # Detect markers.
     # corners: coordinates of the four corners of each marker.
     # ids: IDs of the detected markers.
-    corners, ids, rejected = detector.detectMarkers(gray)
+    corners, ids, rejected = detector.detectMarkers(gray_frame)
 
     # ==========================================
     # SECTION 4: DISPLAY DETECTED INFORMATION
